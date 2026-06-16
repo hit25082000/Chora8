@@ -1,0 +1,10 @@
+{
+  "json_ld": [
+    {
+      "@context": "https://schema.org/",
+      "@type": "WebSite",
+      "name": "Chora 8 Bilhares",
+      "url": "https://www.chora8.com.br"
+    }
+  ]
+}
